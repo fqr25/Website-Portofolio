@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="The 1975 - About You (Official) [tGv7CUutzqU].mp3">
+    <link rel="preconnect" href="1975.jpeg">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Profile</a>
+
+        <nav>
+            <a href="#" class="active"> Home</a>             
+            <a href="#" >Journey</a>
+            <a href="#" >Experience</a>
+            <a href="#" >Contact</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-img">
+            <img src="1975.jpeg" alt="Profile Picture">
+        </div>
+        <div class="home-content">
+            <h1>Hi, i'm <span>Fiqri Aqias</span></h1>
+            <h3>This is my first project</h3>
+            <p>i am student of SMK Wikrama Bogor i am studying at class X my full name is M Fiqri Aqias Alfarizi l was born at two thousand and nine and live in cisarua and i want to majoring in PPLG .</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#" class="btn">Get Contact</a>
+        </div>
+    </section>
+    <audio autoplay loop hidden>
+  <source src="The 1975 - About You (Official) [tGv7CUutzqU].mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+<button onclick="document.getElementById('bg-music').play()">Play music "About You" just tap here!</button>
+
+<audio id="bg-music" loop>
+  <source src="The 1975 - About You (Official) [tGv7CUutzqU].mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+    <script>
+        document.querySelector('.home').addEventListener('click', function() {
+            const audio = document.getElementById('bg-music');
+            if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        });
+    </script>
+</body>
+</html>
